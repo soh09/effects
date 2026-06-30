@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLITCH POP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <div id="canvas-wrap">
+      <canvas id="glcanvas"></canvas>
+
+      <div id="start-screen">
+        <div class="start-content">
+          <div class="start-logo">GLITCH<br>POP</div>
+          <p class="start-sub">real-time video effects</p>
+          <button id="start-btn">ACTIVATE CAMERA</button>
+          <p id="error-msg"></p>
+        </div>
+      </div>
+    </div>
+
+    <aside id="panel">
+      <div id="panel-header">
+        <span class="panel-title">GLITCH POP</span>
+        <span id="fps-counter">-- FPS</span>
+      </div>
+
+      <div class="effects-list">
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">CHROMA ABER</span>
+            <button class="toggle active" data-toggle="chroma">ON</button>
+          </div>
+          <div class="slider-row">
+            <label>AMOUNT</label>
+            <input type="range" class="slider" data-param="chromaAmount" min="0" max="100" value="40">
+          </div>
+        </div>
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">GLITCH TEAR</span>
+            <button class="toggle active" data-toggle="glitch">ON</button>
+          </div>
+          <div class="slider-row">
+            <label>INTENSITY</label>
+            <input type="range" class="slider" data-param="glitchIntensity" min="0" max="100" value="25">
+          </div>
+        </div>
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">SCANLINES</span>
+            <button class="toggle active" data-toggle="scanline">ON</button>
+          </div>
+          <div class="slider-row">
+            <label>DENSITY</label>
+            <input type="range" class="slider" data-param="scanlineDensity" min="0" max="100" value="55">
+          </div>
+          <div class="slider-row">
+            <label>DARKNESS</label>
+            <input type="range" class="slider" data-param="scanlineDarkness" min="0" max="100" value="35">
+          </div>
+        </div>
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">VHS GRAIN</span>
+            <button class="toggle active" data-toggle="grain">ON</button>
+          </div>
+          <div class="slider-row">
+            <label>AMOUNT</label>
+            <input type="range" class="slider" data-param="grainAmount" min="0" max="100" value="28">
+          </div>
+        </div>
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">BLOOM</span>
+            <button class="toggle active" data-toggle="bloom">ON</button>
+          </div>
+          <div class="slider-row">
+            <label>THRESHOLD</label>
+            <input type="range" class="slider" data-param="bloomThreshold" min="0" max="100" value="55">
+          </div>
+          <div class="slider-row">
+            <label>STRENGTH</label>
+            <input type="range" class="slider" data-param="bloomStrength" min="0" max="100" value="45">
+          </div>
+        </div>
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">CRT VIGNETTE</span>
+            <button class="toggle active" data-toggle="vignette">ON</button>
+          </div>
+          <div class="slider-row">
+            <label>STRENGTH</label>
+            <input type="range" class="slider" data-param="vignetteStrength" min="0" max="100" value="50">
+          </div>
+          <div class="slider-row">
+            <label>BARREL</label>
+            <input type="range" class="slider" data-param="barrelAmount" min="0" max="100" value="18">
+          </div>
+        </div>
+
+        <div class="effect-block">
+          <div class="effect-header">
+            <span class="effect-name">GHOST TRAIL</span>
+            <button class="toggle" data-toggle="ghost">OFF</button>
+          </div>
+          <div class="slider-row">
+            <label>DECAY</label>
+            <input type="range" class="slider" data-param="ghostDecay" min="0" max="100" value="80">
+          </div>
+        </div>
+
+      </div>
+
+      <div id="panel-actions">
+        <button id="bypass-btn" class="action-btn">BYPASS ALL</button>
+        <button id="chaos-btn" class="action-btn">CHAOS MODE</button>
+        <button id="save-btn" class="action-btn">SAVE FRAME</button>
+        <button id="cam-off-btn" class="action-btn danger">CAMERA OFF</button>
+      </div>
+    </aside>
+
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
